@@ -1,0 +1,45 @@
+
+<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 650px; margin: 0 auto; background: #f9fafb; padding: 30px; border-radius: 12px; border: 1px solid #e5e7eb;">
+
+  <!-- Header -->
+  <div style="text-align: center; padding: 20px; background: linear-gradient(135deg, #2563eb, #3b82f6); color: #fff; border-radius: 10px 10px 0 0;">
+    <h1 style="margin: 0; font-size: 26px;">Welcome to <span style="color: #facc15;">E-Voting</span>!</h1>
+    <p style="margin: 5px 0 0; font-size: 14px;">Your trusted digital voting platform</p>
+  </div>
+
+  <!-- Body -->
+  <div style="padding: 25px; background: #fff; border-radius: 0 0 10px 10px;">
+    <p style="font-size: 16px; color: #374151;">Hello <b><%= username %></b>,</p>
+    <p style="font-size: 15px; color: #4b5563;">
+      Thank you for registering with <b>E-Voting</b>. To complete your registration, please verify your email by using the OTP below:
+    </p>
+
+    <!-- OTP Box -->
+    <div style="background: linear-gradient(135deg, #fcd34d, #f59e0b); padding: 25px; text-align: center; margin: 20px 0; border-radius: 12px; box-shadow: 0px 4px 12px rgba(0,0,0,0.1);">
+      <h1 style="color: #1f2937; font-size: 38px; margin: 0; letter-spacing: 4px;"><%= otp %></h1>
+      <p style="margin: 10px 0 0; font-size: 13px; color: #374151;">Valid for 10 minutes only</p>
+    </div>
+
+    <!-- Call to Action -->
+    <div style="text-align: center; margin: 20px 0;">
+      <a href="#" style="background: #2563eb; color: #fff; padding: 12px 24px; text-decoration: none; border-radius: 8px; font-size: 15px; font-weight: bold; display: inline-block; box-shadow: 0px 3px 6px rgba(0,0,0,0.15);">
+        Verify My Account
+      </a>
+    </div>
+
+    <!-- Footer Text -->
+    <p style="font-size: 14px; color: #6b7280;">
+      If you did not create this account, you can safely ignore this email.
+    </p>
+    <br>
+    <p style="font-size: 15px; color: #374151; font-weight: 500;">
+      Best regards,<br>
+      <span style="color: #2563eb;">E-Voting Team</span>
+    </p>
+  </div>
+
+  <!-- Footer Note -->
+  <div style="text-align: center; margin-top: 20px; font-size: 12px; color: #9ca3af;">
+    © <%= new Date().getFullYear() %> E-Voting. All rights reserved.
+  </div>
+</div>
